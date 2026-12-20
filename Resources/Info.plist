@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>UploadHub</string>
+	<key>CFBundleDisplayName</key>
+	<string>UploadHub</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.uploadhub</string>
+	<key>CFBundleExecutable</key>
+	<string>UploadHub</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>de</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>de</string>
+	</array>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Lädt Videos auf YouTube hoch und setzt nach Abbrüchen fort.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>UploadHub liest die gewählten Videos, um sie auf YouTube hochzuladen.</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>UploadHub liest die gewählten Videos, um sie auf YouTube hochzuladen.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>UploadHub liest die gewählten Videos, um sie auf YouTube hochzuladen.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>UploadHub liest die gewählten Videos, um sie auf YouTube hochzuladen.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>UploadHub liest die gewählten Videos, um sie auf YouTube hochzuladen.</string>
+</dict>
+</plist>
